@@ -1,0 +1,16 @@
+[
+  {
+    "remoteWorkTime": 255,
+    "totalRemoteTime": 255,
+    "remoteWorkFuel": 255,
+    "totalRemoteWorkFuel": 255,
+    "remoteIdleTime": 255,
+    "totalRemoteIdleTime": 255,
+    "remoteIdleFuel": 255,
+    "totalRemoteIdleFuel": 255,
+    "siteWorkTime": 255,
+    "siteWorkFuel": 255,
+    "siteIdleTime": 255,
+    "siteIdleFuel": 255
+  }
+]
